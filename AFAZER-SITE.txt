@@ -1,0 +1,22 @@
+TO DO
+
+(X) - Receitas
+(X) - Arrumar lógica das despesas
+(X) - Fechar vendas do dia
+(X) - Área do estoque [Mostrar quantidade de produtos que tem por área e previsão de renovar estoque]
+( ) - Personalização do layout
+(X) - Despesas [Acrescentar impostos por venda/geral/cartoes Disperdicios mensais]
+(X) - Arrumar lógica preço do produto
+(X) - Arrumar lógica desperdícios
+( ) - Arrumar lógica servi-service
+( ) - Área de alugar quartos/hostel
+(X) - Estoque
+(X) - Caixa da empresa/giro
+( ) - relatorios comparando desperdicios vendas produtos mais vendidos clientes novos clientes sem comprar quantos clientes compraram de pois de um tempo, quantos fiados tem produtos menos vendidos
+(X) - Arromar lógico da unidade de produto/estoque
+( ) - Deixar expansivo
+( ) - Arrumar logica produtos, logica dos custos para entrar como despesas
+( ) - Relatórios em gráficos de vendas/margens/custos
+( ) - Gráficos de clientes
+( ) - colocar equipamentos
+( ) - Arrumar lógica de como conversa produtos estoque e custo e lógica dos relatórios
